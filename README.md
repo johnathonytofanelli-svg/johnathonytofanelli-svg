@@ -1,6 +1,6 @@
-<div align="center">
-  <img src="./formal.jpg" width="180" alt="My Formal Photo">
-</div>
+<p align="center">
+  <img src="formal.jpg" width="180" alt="John Athony Tofanelli">
+</p>
 
 # Hi, I'm John Athony Tofanelli! 👋
 
