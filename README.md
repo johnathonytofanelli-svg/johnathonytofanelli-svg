@@ -1,6 +1,6 @@
-<p align="center">
-  <img src="formal.jpg" width="180" alt="John Athony Tofanelli">
-</p>
+<div align="center">
+  <img src="./f08d0b0a-f96f-476f-a81b-e38ad681250e.jpg" width="180" alt="John Athony Tofanelli">
+</div>
 
 # Hi, I'm John Athony Tofanelli! 👋
 
