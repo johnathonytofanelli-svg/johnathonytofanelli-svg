@@ -1,3 +1,6 @@
+<div align="center">
+  <img src="./formal.jpg" width="180" alt="My Formal Photo">
+</div>
 
 # Hi, I'm John Athony Tofanelli! 👋
 
