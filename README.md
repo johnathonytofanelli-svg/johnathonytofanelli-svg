@@ -1,7 +1,9 @@
 # Hi, I'm John Athony Tofanelli! 👋
 
 <p align="center">
-  <img src="./f08d0b0a-f96f-476f-a81b-e38ad681250e.jpg" width="180" alt="John Athony Tofanelli">
+  <img src="./poctire%20kof08d0b0a-f96f-476f-a81b-e38ad681250e.jpg"
+       alt="John Athony Tofanelli"
+       width="200">
 </p>
 
 ## About Me
